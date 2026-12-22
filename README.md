@@ -1,5 +1,12 @@
 # Projeto Apriori em C
 
+## Contexto acadêmico e competências técnicas
+
+Projeto da disciplina **Inteligência Artificial (ECOM031)** do bacharelado em Ciência da Computação da UFAL, registrada em 2026.1. A implementação estuda mineração de dados por regras de associação: geração de conjuntos candidatos e frequentes (Apriori), suporte, confiança e busca level-wise em bases transacionais.
+
+A organização modular em C, o Makefile, a suíte de testes e o workflow de integração contínua evidenciam a aplicação de fundamentos de algoritmos, processamento de dados e engenharia de software. O projeto tem finalidade didática.
+
+
 Projeto didatico em C que le uma base de compras, aplica o algoritmo Apriori com busca level-wise e gera um relatorio com itemsets frequentes e regras de associacao.
 
 ---
